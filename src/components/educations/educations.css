@@ -1,0 +1,67 @@
+.education__cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.education__card {
+  background: var(--color-bg-variant);
+  border: 1px solid transparent;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  transition: var(--transition);
+}
+
+.education__card:hover {
+  background: transparent;
+  border-color: var(--color-primary-variant);
+  cursor: default;
+}
+
+.education__content{
+    display: flex;
+    gap: 1rem;
+}
+
+.education__icon {
+  font-size: 2rem; /* Large icon */
+  color: var(--color-primary);
+  margin-bottom: 1rem;
+}
+
+.education__year {
+  display: inline-block;
+  background: var(--color-primary);
+  color: var(--color-bg);
+  padding: 0.4rem 1rem;
+  border-radius: 2rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.education__card h4 {
+    font-style: italic;
+    color: var(--color-light);
+    margin: 0.4rem 0 0.4rem;
+}
+
+.education__card p {
+    color: var(--color-light);
+}
+
+/* Tablet */
+@media screen and (max-width: 1024px) {
+  .education__cards {
+    grid-template-columns: 1fr 1fr; /* Keep 2 columns */
+    gap: 1.5rem;
+  }
+}
+
+/* Mobile */
+@media screen and (max-width: 600px) {
+  .education__cards {
+    grid-template-columns: 1fr; /* Stack to 1 column */
+    gap: 1.5rem;
+  }
+}
