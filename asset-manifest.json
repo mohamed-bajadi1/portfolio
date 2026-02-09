@@ -1,30 +1,30 @@
 {
   "files": {
-    "main.css": "/static/css/main.ad83787b.css",
-    "main.js": "/static/js/main.91ece1b0.js",
-    "static/media/project_3.png": "/static/media/project_3.64ae411422773cb15f49.png",
-    "static/media/project_6.png": "/static/media/project_6.27aeb4c5be769fec86f5.png",
-    "static/media/project_4.png": "/static/media/project_4.7aae823704bd3d399c4b.png",
-    "static/media/project_2.png": "/static/media/project_2.4ab2f3b8f9a36f98a1db.png",
-    "static/media/project_5.png": "/static/media/project_5.1f0131b4fbbf31a49e45.png",
-    "static/media/Cert_1.png": "/static/media/Cert_1.269ea84234f6bd1039fb.png",
-    "static/media/Cert_3.png": "/static/media/Cert_3.53f6e514062c2f6442a5.png",
-    "static/media/Cert_2.png": "/static/media/Cert_2.12c4e95a7a660ce2d16c.png",
-    "static/media/me.png": "/static/media/me.fe718243bd1285118799.png",
-    "static/media/about_img.png": "/static/media/about_img.ae77633aa4d3fd9d67c3.png",
-    "static/media/bajadi_mohamed_resume.pdf": "/static/media/bajadi_mohamed_resume.5283cd6bc11dd1bf64e1.pdf",
-    "static/media/project_1.png": "/static/media/project_1.6f3f2eab8582f7ee3b90.png",
-    "static/media/Cert_8.jpg": "/static/media/Cert_8.962546ea13b8036f3415.jpg",
-    "static/media/Cert_4.png": "/static/media/Cert_4.857d9ca7d46bbbdb0873.png",
-    "static/media/Cert_7.png": "/static/media/Cert_7.158ec4c86d24c1ce3b66.png",
-    "static/media/Cert_6.png": "/static/media/Cert_6.7f17e7bbfbccfa9edcf9.png",
-    "static/media/Cert_5.png": "/static/media/Cert_5.1a195345b2c27f7892ff.png",
-    "index.html": "/index.html",
-    "main.ad83787b.css.map": "/static/css/main.ad83787b.css.map",
-    "main.91ece1b0.js.map": "/static/js/main.91ece1b0.js.map"
+    "main.css": "./static/css/main.ad83787b.css",
+    "main.js": "./static/js/main.ac2a7880.js",
+    "static/media/project_3.png": "./static/media/project_3.64ae411422773cb15f49.png",
+    "static/media/project_6.png": "./static/media/project_6.27aeb4c5be769fec86f5.png",
+    "static/media/project_4.png": "./static/media/project_4.7aae823704bd3d399c4b.png",
+    "static/media/project_2.png": "./static/media/project_2.4ab2f3b8f9a36f98a1db.png",
+    "static/media/project_5.png": "./static/media/project_5.1f0131b4fbbf31a49e45.png",
+    "static/media/Cert_1.png": "./static/media/Cert_1.269ea84234f6bd1039fb.png",
+    "static/media/Cert_3.png": "./static/media/Cert_3.53f6e514062c2f6442a5.png",
+    "static/media/Cert_2.png": "./static/media/Cert_2.12c4e95a7a660ce2d16c.png",
+    "static/media/me.png": "./static/media/me.fe718243bd1285118799.png",
+    "static/media/about_img.png": "./static/media/about_img.ae77633aa4d3fd9d67c3.png",
+    "static/media/bajadi_mohamed_resume.pdf": "./static/media/bajadi_mohamed_resume.5283cd6bc11dd1bf64e1.pdf",
+    "static/media/project_1.png": "./static/media/project_1.6f3f2eab8582f7ee3b90.png",
+    "static/media/Cert_8.jpg": "./static/media/Cert_8.962546ea13b8036f3415.jpg",
+    "static/media/Cert_4.png": "./static/media/Cert_4.857d9ca7d46bbbdb0873.png",
+    "static/media/Cert_7.png": "./static/media/Cert_7.158ec4c86d24c1ce3b66.png",
+    "static/media/Cert_6.png": "./static/media/Cert_6.7f17e7bbfbccfa9edcf9.png",
+    "static/media/Cert_5.png": "./static/media/Cert_5.1a195345b2c27f7892ff.png",
+    "index.html": "./index.html",
+    "main.ad83787b.css.map": "./static/css/main.ad83787b.css.map",
+    "main.ac2a7880.js.map": "./static/js/main.ac2a7880.js.map"
   },
   "entrypoints": [
     "static/css/main.ad83787b.css",
-    "static/js/main.91ece1b0.js"
+    "static/js/main.ac2a7880.js"
   ]
 }
